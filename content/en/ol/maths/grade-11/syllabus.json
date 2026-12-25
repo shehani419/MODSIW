@@ -1,0 +1,269 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Chapter list and sections taken from the government textbook. Competencies and learning outcomes must be added from the official NIE syllabus. A subject teacher on our team must check this file.",
+  "source": {
+    "title": "PLACEHOLDER: NIE Grade 11 Mathematics syllabus",
+    "publisher": "National Institute of Education (NIE)",
+    "url": "",
+    "year": null
+  },
+  "textbook": {
+    "title": "Grade 11 Mathematics textbook",
+    "publisher": "Educational Publications Department",
+    "url": "https://www.edupub.gov.lk"
+  },
+  "topics": [
+    {
+      "id": "g11-maths-real-numbers",
+      "chapter": 1,
+      "unit": "real-numbers",
+      "title": "Real Numbers",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-indices-and-logarithms-1",
+      "chapter": 2,
+      "unit": "indices-and-logarithms-1",
+      "title": "Indices and Logarithms I",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-indices-and-logarithms-2",
+      "chapter": 3,
+      "unit": "indices-and-logarithms-2",
+      "title": "Indices and Logarithms II",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-surface-area-of-solids",
+      "chapter": 4,
+      "unit": "surface-area-of-solids",
+      "title": "Surface Area of Solids",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-volume-of-solids",
+      "chapter": 5,
+      "unit": "volume-of-solids",
+      "title": "Volume of Solids",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-binomial-expressions",
+      "chapter": 6,
+      "unit": "binomial-expressions",
+      "title": "Binomial Expressions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-algebraic-fractions",
+      "chapter": 7,
+      "unit": "algebraic-fractions",
+      "title": "Algebraic Fractions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-areas-of-plane-figures-between-parallel-lines",
+      "chapter": 8,
+      "unit": "areas-of-plane-figures-between-parallel-lines",
+      "title": "Areas of Plane Figures between Parallel Lines",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-percentages",
+      "chapter": 9,
+      "unit": "percentages",
+      "title": "Percentages",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-share-market",
+      "chapter": 10,
+      "unit": "share-market",
+      "title": "Share Market",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-the-midpoint-theorem",
+      "chapter": 11,
+      "unit": "the-midpoint-theorem",
+      "title": "The Midpoint Theorem",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-graphs",
+      "chapter": 12,
+      "unit": "graphs",
+      "title": "Graphs",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-equations",
+      "chapter": 13,
+      "unit": "equations",
+      "title": "Equations",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-equiangular-triangles",
+      "chapter": 14,
+      "unit": "equiangular-triangles",
+      "title": "Equiangular Triangles",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-data-representation-and-interpretation",
+      "chapter": 15,
+      "unit": "data-representation-and-interpretation",
+      "title": "Data Representation and Interpretation",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-geometric-progressions",
+      "chapter": 16,
+      "unit": "geometric-progressions",
+      "title": "Geometric Progressions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-pythagoras-theorem",
+      "chapter": 17,
+      "unit": "pythagoras-theorem",
+      "title": "Pythagoras' Theorem",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-trigonometry",
+      "chapter": 18,
+      "unit": "trigonometry",
+      "title": "Trigonometry",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-matrices",
+      "chapter": 19,
+      "unit": "matrices",
+      "title": "Matrices",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-inequalities",
+      "chapter": 20,
+      "unit": "inequalities",
+      "title": "Inequalities",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-cyclic-quadrilaterals",
+      "chapter": 21,
+      "unit": "cyclic-quadrilaterals",
+      "title": "Cyclic Quadrilaterals",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-tangents",
+      "chapter": 22,
+      "unit": "tangents",
+      "title": "Tangents",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-constructions",
+      "chapter": 23,
+      "unit": "constructions",
+      "title": "Constructions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-sets",
+      "chapter": 24,
+      "unit": "sets",
+      "title": "Sets",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-probability",
+      "chapter": 25,
+      "unit": "probability",
+      "title": "Probability",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    }
+  ]
+}

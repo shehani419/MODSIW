@@ -1,0 +1,236 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Chapter list and sections taken from the government textbook. Competencies and learning outcomes must be added from the official NIE syllabus. A subject teacher on our team must check this file.",
+  "source": {
+    "title": "PLACEHOLDER: NIE Grade 11 Science syllabus",
+    "publisher": "National Institute of Education (NIE)",
+    "url": "",
+    "year": null
+  },
+  "textbook": {
+    "title": "11 ශ්‍රේණිය විද්‍යාව පෙළපොත",
+    "publisher": "Educational Publications Department",
+    "url": "https://www.edupub.gov.lk"
+  },
+  "topics": [
+    {
+      "id": "g11-science-living-tissues",
+      "chapter": 1,
+      "unit": "living-tissues",
+      "title": "ජීවී පටක",
+      "sections": [
+        "ශාක පටක",
+        "සත්ත්ව පටක"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-photosynthesis",
+      "chapter": 2,
+      "unit": "photosynthesis",
+      "title": "ප්‍රභාසංශ්ලේෂණය",
+      "sections": [
+        "ප්‍රභාසංශ්ලේෂණය කෙරෙහි බලපාන සාධක",
+        "ප්‍රභාසංශ්ලේෂණයේ ඵල",
+        "ප්‍රභාසංශ්ලේෂණයේ කාර්යභාරය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-mixtures",
+      "chapter": 3,
+      "unit": "mixtures",
+      "title": "මිශ්‍රණ",
+      "sections": [
+        "මිශ්‍රණ වර්ග",
+        "මිශ්‍රණයක සංයුතිය",
+        "මිශ්‍රණවල සංඝටක වෙන්කිරීම"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-waves-and-their-applications",
+      "chapter": 4,
+      "unit": "waves-and-their-applications",
+      "title": "තරංග සහ ඒවායේ යෙදීම්",
+      "sections": [
+        "යාන්ත්‍රික තරංග",
+        "විද්‍යුත් චුම්බක තරංග",
+        "ධ්වනිය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-geometrical-optics",
+      "chapter": 5,
+      "unit": "geometrical-optics",
+      "title": "ප්‍රකාශ විද්‍යාව",
+      "sections": [
+        "ආලෝක පරාවර්තනය",
+        "වක්‍ර (ගෝලීය) දර්පණ",
+        "ආලෝකයේ වර්තනය",
+        "කාච"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-biological-processes-in-human-body",
+      "chapter": 6,
+      "unit": "biological-processes-in-human-body",
+      "title": "මානව දේහ ක්‍රියාවලි",
+      "sections": [
+        "මිනිසාගේ ආහාර ජීරණ ක්‍රියාවලිය",
+        "මිනිසාගේ ශ්වසන ක්‍රියාවලිය",
+        "මිනිසාගේ බහිස්‍රාවී ක්‍රියාවලිය",
+        "මිනිසාගේ රුධිර සංසරණ ක්‍රියාවලිය",
+        "මිනිසාගේ සමායෝජනය හා සමස්ථිති ක්‍රියාවලිය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-acids-bases-and-salts",
+      "chapter": 7,
+      "unit": "acids-bases-and-salts",
+      "title": "අම්ල, භස්ම හා ලවණ",
+      "sections": [
+        "අම්ල",
+        "භස්ම",
+        "ලවණ",
+        "උදාසීනීකරණය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-heat-changes-associated-with-chemical-reactions",
+      "chapter": 8,
+      "unit": "heat-changes-associated-with-chemical-reactions",
+      "title": "රසායනික ප්‍රතික්‍රියා ආශ්‍රිත තාප විපර්යාස",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-heat",
+      "chapter": 9,
+      "unit": "heat",
+      "title": "තාපය",
+      "sections": [
+        "උෂ්ණත්වය",
+        "තාපය",
+        "පදාර්ථයේ අවස්ථා විපර්යාස",
+        "තාපජ ප්‍රසාරණය",
+        "තාප සංක්‍රාමණය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-power-and-energy-of-electric-appliances",
+      "chapter": 10,
+      "unit": "power-and-energy-of-electric-appliances",
+      "title": "විද්‍යුත් උපකරණවල ජවය හා ශක්තිය",
+      "sections": [
+        "විද්‍යුත් උපකරණයක ක්ෂමතාව",
+        "විද්‍යුත් උපකරණවල දී වැය වන විද්‍යුත් ශක්තිය",
+        "විද්‍යුත් උපකරණවල කාර්යක්ෂමතාව හා බලශක්ති සංරක්ෂණය",
+        "ගෘහ විද්‍යුත් පරිපථ",
+        "කිලෝවොට් පැයවලින් විද්‍යුත් ශක්තිය මැනීම"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-electronics",
+      "chapter": 11,
+      "unit": "electronics",
+      "title": "ඉලෙක්ට්‍රොනික විද්‍යාව",
+      "sections": [
+        "හැඳින්වීම",
+        "p - n සන්ධිය",
+        "p - n සන්ධි ඩයෝඩය",
+        "ප්‍රත්‍යාවර්තක ධාරා සෘජුකරණය",
+        "ට්‍රාන්සිස්ටර"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-electrochemistry",
+      "chapter": 12,
+      "unit": "electrochemistry",
+      "title": "විද්‍යුත් රසායනය",
+      "sections": [
+        "විද්‍යුත් රසායනික කෝෂ",
+        "විද්‍යුත් විච්ඡේදනය",
+        "ලෝහ විඛාදනය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-electromagnetism-and-electromagnetic-induction",
+      "chapter": 13,
+      "unit": "electromagnetism-and-electromagnetic-induction",
+      "title": "විද්‍යුත් චුම්බකත්වය සහ විද්‍යුත් චුම්බක ප්‍රේරණය",
+      "sections": [
+        "චුම්බකත්වය",
+        "ධාරාවේ චුම්බක ඵලය",
+        "විද්‍යුත් චුම්බක ප්‍රේරණය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-hydrocarbons-and-their-derivatives",
+      "chapter": 14,
+      "unit": "hydrocarbons-and-their-derivatives",
+      "title": "හයිඩ්‍රොකාබන හා ඒවායේ ව්‍යුත්පන්න",
+      "sections": [
+        "හයිඩ්‍රොකාබන",
+        "එතීන්වල ව්‍යුත්පන්න",
+        "බහුඅවයවක"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-biosphere",
+      "chapter": 15,
+      "unit": "biosphere",
+      "title": "ජෛවගෝලය",
+      "sections": [
+        "ජෛවගෝලයේ පවතින සංවිධාන මට්ටම් හා අන්තර් ක්‍රියා",
+        "පරිසර පද්ධතිවල සමතුලිතතාව පවත්වා ගැනීමට දායක වන යාන්ත්‍රණ",
+        "විවිධ පරිසර දූෂක හා ඒවායේ බලපෑම්",
+        "ජීවන රටාව වෙනස් වීම කෙරෙහි බලපාන සාධක හා එමගින් ඇති වන ගැටලු",
+        "තිරසාර සංවර්ධනය හා පරිසර කළමනාකරණය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    }
+  ]
+}

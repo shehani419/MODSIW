@@ -1,0 +1,333 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Chapter list and sections taken from the government textbook. Competencies and learning outcomes must be added from the official NIE syllabus. A subject teacher on our team must check this file.",
+  "source": {
+    "title": "PLACEHOLDER: NIE Grade 10 Science syllabus",
+    "publisher": "National Institute of Education (NIE)",
+    "url": "",
+    "year": null
+  },
+  "textbook": {
+    "title": "10 ශ්‍රේණිය විද්‍යාව පෙළපොත",
+    "publisher": "Educational Publications Department",
+    "url": "https://www.edupub.gov.lk"
+  },
+  "topics": [
+    {
+      "id": "g10-science-chemical-basis-of-life",
+      "chapter": 1,
+      "unit": "chemical-basis-of-life",
+      "title": "ජීවයේ රසායනික පදනම",
+      "sections": [
+        "කාබෝහයිඩ්‍රේට",
+        "ප්‍රෝටීන්",
+        "ලිපිඩ",
+        "නියුක්ලෙයික් අම්ල",
+        "ජලය",
+        "ඛනිජ ලවණ",
+        "විටමින්"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-motion-in-a-straight-line",
+      "chapter": 2,
+      "unit": "motion-in-a-straight-line",
+      "title": "සරල රේඛීය චලිතය",
+      "sections": [
+        "දුර හා විස්ථාපනය",
+        "වේගය",
+        "ප්‍රවේගය",
+        "ත්වරණය",
+        "විස්ථාපන කාල ප්‍රස්තාර",
+        "ප්‍රවේග කාල ප්‍රස්තාර",
+        "ගුරුත්වජ ත්වරණය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-structure-of-matter",
+      "chapter": 3,
+      "unit": "structure-of-matter",
+      "title": "පදාර්ථයේ ව්‍යුහය",
+      "sections": [
+        "පරමාණුව පිළිබඳ ග්‍රහ ආකෘතිය",
+        "ඉලෙක්ට්‍රෝන වින්‍යාසය",
+        "නූතන ආවර්තිතා වගුව",
+        "සමස්ථානික",
+        "ආවර්තිතා වගුවේ දැකිය හැකි රටා",
+        "ලෝහ, අලෝහ සහ ලෝහාලෝහ",
+        "රසායනික සූත්‍ර"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-newtons-laws-of-motion",
+      "chapter": 4,
+      "unit": "newtons-laws-of-motion",
+      "title": "චලිතය පිළිබඳ නිව්ටන් නියම",
+      "sections": [
+        "බලයේ ස්වභාවය හා එහි බලපෑම්",
+        "ගම්‍යතාව",
+        "ස්කන්ධය හා බර"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-friction",
+      "chapter": 5,
+      "unit": "friction",
+      "title": "ඝර්ෂණය",
+      "sections": [
+        "ඝර්ෂණයේ ස්වභාවය",
+        "ඝර්ෂණ බලයේ ස්ථිතික, සීමාකාරී සහ ගතික අවස්ථා",
+        "සීමාකාරී ඝර්ෂණ බලය කෙරෙහි බලපාන සාධක",
+        "ඝර්ෂණ බලයේ ප්‍රායෝගික අවස්ථා"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-structure-and-functions-of-the-plant-and-animal-cell",
+      "chapter": 6,
+      "unit": "structure-and-functions-of-the-plant-and-animal-cell",
+      "title": "ශාක හා සත්ත්ව සෛලවල ව්‍යුහය හා කෘත්‍ය",
+      "sections": [
+        "ජීවයේ මූලික තැනුම් ඒකකය",
+        "සෛලය පිළිබඳ සංකල්පය",
+        "සෛලවල ව්‍යුහය",
+        "සෛල ඉන්ද්‍රියිකා හා ව්‍යුහ",
+        "සෛල වර්ධනය හා සෛල විභාජනය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-quantification-of-elements-and-compounds",
+      "chapter": 7,
+      "unit": "quantification-of-elements-and-compounds",
+      "title": "මූලද්‍රව්‍ය හා සංයෝග ප්‍රමාණනය",
+      "sections": [
+        "සාපේක්ෂ පරමාණුක ස්කන්ධය",
+        "සාපේක්ෂ අණුක ස්කන්ධය",
+        "ඇවගාඩ්‍රෝ නියතය",
+        "මවුලය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-characteristics-of-organisms",
+      "chapter": 8,
+      "unit": "characteristics-of-organisms",
+      "title": "ජීවීන්ගේ ලාක්ෂණික",
+      "sections": [
+        "සෛලීය සංවිධානය",
+        "පෝෂණය",
+        "ශ්වසනය",
+        "උද්දීප්‍යතාව හා සමායෝජනය",
+        "බහිස්‍රාවය",
+        "චලනය",
+        "ප්‍රජනනය",
+        "වර්ධනය හා විකසනය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-resultant-force",
+      "chapter": 9,
+      "unit": "resultant-force",
+      "title": "සම්ප්‍රයුක්ත බලය",
+      "sections": [
+        "බල කිහිපයක සම්ප්‍රයුක්තය",
+        "ඒක රේඛීය බල දෙකක සම්ප්‍රයුක්තය",
+        "සමාන්තර බල දෙකක සම්ප්‍රයුක්තය",
+        "ආනත බල දෙකක සම්ප්‍රයුක්තය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-chemical-bonds",
+      "chapter": 10,
+      "unit": "chemical-bonds",
+      "title": "රසායනික බන්ධන",
+      "sections": [
+        "අයනික බන්ධන",
+        "සහසංයුජ බන්ධන",
+        "බන්ධනවල ධ්‍රැවීයතාව",
+        "අන්තර් අණුක බන්ධන",
+        "අයනික හා සහසංයුජ සංයෝගවල ගුණ"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-turning-effect-of-a-force",
+      "chapter": 11,
+      "unit": "turning-effect-of-a-force",
+      "title": "බලයක භ්‍රමණ ආචරණය",
+      "sections": [
+        "ඝූර්ණය",
+        "බල යුග්මය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-equilibrium-of-forces",
+      "chapter": 12,
+      "unit": "equilibrium-of-forces",
+      "title": "බල සමතුලිතතාව",
+      "sections": [
+        "බල සමතුලිතතාව හැඳින්වීම",
+        "බල දෙකක් යටතේ වස්තුවක සමතුලිතතාව",
+        "ඒකතල සමාන්තර බල තුනක් යටතේ වස්තුවක සමතුලිතතාව",
+        "සමාන්තර නොවන ඒකතල බල තුනක් යටතේ වස්තුවක සමතුලිතතාව"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-the-world-of-life",
+      "chapter": 13,
+      "unit": "the-world-of-life",
+      "title": "ජෛව ලෝකය",
+      "sections": [
+        "ජීවීන් වර්ගීකරණය",
+        "ජීවීන් නාමකරණය"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-continuity-of-life",
+      "chapter": 14,
+      "unit": "continuity-of-life",
+      "title": "ජීවයේ අඛණ්ඩතාව",
+      "sections": [
+        "ප්‍රජනනය",
+        "ශාකවල ප්‍රජනනය",
+        "මානව ප්‍රජනනය",
+        "ලිංගිකව සම්ප්‍රේෂණය වන රෝග"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-hydrostatic-pressure-and-its-applications",
+      "chapter": 15,
+      "unit": "hydrostatic-pressure-and-its-applications",
+      "title": "ද්‍රවස්ථිති පීඩනය හා එහි යෙදීම්",
+      "sections": [
+        "පීඩනය",
+        "ද්‍රව පීඩනය",
+        "ද්‍රව මගින් පීඩනය සම්ප්‍රේෂණය",
+        "වායු පීඩනය",
+        "ඉපිලීම"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-changes-in-matter",
+      "chapter": 16,
+      "unit": "changes-in-matter",
+      "title": "පදාර්ථයේ වෙනස් වීම්",
+      "sections": [
+        "රසායනික විපර්යාස",
+        "රසායනික සමීකරණ",
+        "ලෝහවල ප්‍රතික්‍රියතාව",
+        "සක්‍රියතා ශ්‍රේණිය",
+        "වායු පිළියෙල කිරීම, ගුණ හා භාවිත"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-rate-of-reactions",
+      "chapter": 17,
+      "unit": "rate-of-reactions",
+      "title": "ප්‍රතික්‍රියා ශීඝ්‍රතාව",
+      "sections": [
+        "ප්‍රතික්‍රියා ශීඝ්‍රතාව කෙරෙහි බලපාන සාධක"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-work-energy-and-power",
+      "chapter": 18,
+      "unit": "work-energy-and-power",
+      "title": "කාර්යය, ශක්තිය හා ජවය",
+      "sections": [
+        "කාර්යය",
+        "ශක්තිය",
+        "ජවය හෙවත් ක්ෂමතාව"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-current-electricity",
+      "chapter": 19,
+      "unit": "current-electricity",
+      "title": "ධාරා විද්‍යුතය",
+      "sections": [
+        "ස්ථිති විද්‍යුතය හා ධාරා විද්‍යුතය",
+        "සන්නායක තුළින් විදුලිය ගැලීම",
+        "විභව අන්තරය සහ විද්‍යුත් ගාමක බලය",
+        "සන්නායකයක් තුළින් ගලන ධාරාව හා සන්නායකයෙහි දෙකෙළවර විභව අන්තරය අතර සම්බන්ධය",
+        "සන්නායකයක ප්‍රතිරෝධය කෙරෙහි බලපාන සාධක",
+        "ප්‍රතිරෝධක",
+        "ප්‍රතිරෝධක පද්ධති"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-inheritance",
+      "chapter": 20,
+      "unit": "inheritance",
+      "title": "ප්‍රවේණිය",
+      "sections": [
+        "ජීවීන් අතර පවත්නා විවිධත්වය",
+        "ආවේණිය පිළිබඳව මෙන්ඩල්ගේ පරීක්ෂණ",
+        "ප්‍රවේණි විද්‍යාවේ මූලික සංකල්ප",
+        "මානව ආවේණිය",
+        "මිනිසාගේ ලිංග නිර්ණය",
+        "මානව ප්‍රවේණික ආබාධ",
+        "ජාන ඉංජිනේරු විද්‍යාව"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    }
+  ]
+}

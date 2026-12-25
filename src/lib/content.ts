@@ -186,8 +186,13 @@ export function getUnit(address: UnitAddress, unit: string): Unit | undefined {
 
 export type SyllabusTopic = {
   id: string;
+  /** Chapter number in the textbook. Also the unit's order. */
+  chapter: number;
   unit: string | null;
   title: string;
+  /** Section headings from the textbook chapter. */
+  sections: string[];
+  /** From the official NIE syllabus. Empty until the team adds it. */
   competency: string;
   learningOutcomes: string[];
   periods: number | null;
@@ -196,6 +201,7 @@ export type SyllabusTopic = {
 export type Syllabus = {
   status: Status;
   source: { title: string; publisher: string; url: string; year: number | null };
+  textbook?: { title: string; publisher: string; url: string };
   topics: SyllabusTopic[];
 };
 

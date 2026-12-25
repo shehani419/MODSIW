@@ -103,7 +103,9 @@ MODSIW/
 ├── config/                Lists of languages, levels and subjects
 ├── locales/               Button and menu words: si.json, en.json, ta.json
 ├── content/               All lessons, separate from the code
-│   └── si/ol/maths/grade-10/01-sets/   The sample unit
+│   ├── si/ol/…/syllabus.json  Chapter lists for every grade (Sinhala)
+│   ├── en/ol/…/syllabus.json  Chapter lists for every grade (English)
+│   └── si/ol/maths/grade-10/18-sets/   The sample unit
 ├── src/
 │   ├── app/               Website pages
 │   ├── components/        Reusable parts: icons, video player, progress
@@ -146,7 +148,7 @@ content/si/ol/maths/
 └── grade-10/
     ├── syllabus.json        Our summary of the official syllabus (for the AI)
     ├── paper-format.json    What a model paper looks like (for the AI)
-    └── 01-sets/             One unit
+    └── 18-sets/             One unit (chapter 18)
         ├── meta.json        Title, order, keywords and status
         ├── lesson.md        The short lesson
         ├── videos.json      YouTube video IDs
@@ -162,15 +164,26 @@ them yet. See "Run the website" below to preview them.
 
 ## How to add a new unit
 
-1. Go to the right folder, for example `content/si/ol/maths/grade-10/`.
-2. Copy the `01-sets` folder. Name the copy with the next number and a short
-   English name, like `02-logarithms`.
-3. In `meta.json`, change the `id`, `unit`, `order`, `title`, `summary` and
-   `keywords`. Keep `status` as `"draft"`.
-4. Write the lesson, questions and fact cards.
+Every unit is a chapter in the grade's `syllabus.json`. To see the chapters
+of a grade:
+
+```
+npm run new-unit -- si ol maths 10
+```
+
+1. Create the unit from its chapter, for example Grade 10 Maths, chapter 19:
+   ```
+   npm run new-unit -- si ol maths 10 logarithms-1
+   ```
+   This makes `content/si/ol/maths/grade-10/19-logarithms-1/` with every
+   file a unit needs, all marked `"draft"`.
+2. In `meta.json`, fill in the `summary` and `keywords`.
+3. Write the lesson, questions and fact cards **in our own words**. Use the
+   textbook as a reference, but do not copy its text, examples or diagrams.
+4. Add SVG diagrams in a `diagrams/` folder if needed.
 5. Add YouTube video IDs and past paper links.
 6. Run `npm test` to check the unit.
-7. Ask a teacher to check every file. The teacher changes `status` to
+7. Ask a subject teacher on our team to check every file. The teacher changes `status` to
    `"teacher-checked"` and adds their name and the date.
 
 Full guide: [docs/content-guide.md](docs/content-guide.md)

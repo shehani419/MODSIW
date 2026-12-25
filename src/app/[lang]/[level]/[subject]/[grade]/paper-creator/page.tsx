@@ -74,15 +74,18 @@ async function PaperCreator({ params }: { params: Params }) {
           </p>
           <ol className="syllabus-list">
             {syllabus.topics.map((topic) => (
-              <li key={topic.id}>
+              <li key={topic.id} value={topic.chapter}>
                 <strong>{topic.title}</strong>
-                <p>{topic.competency}</p>
+                {topic.competency && <p>{topic.competency}</p>}
                 {topic.learningOutcomes.length > 0 && (
                   <ul>
                     {topic.learningOutcomes.map((o) => (
                       <li key={o}>{o}</li>
                     ))}
                   </ul>
+                )}
+                {topic.learningOutcomes.length === 0 && topic.sections.length > 0 && (
+                  <p className="hint-text">{topic.sections.join(" · ")}</p>
                 )}
               </li>
             ))}

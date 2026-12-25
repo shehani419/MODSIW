@@ -1,0 +1,236 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Chapter list and sections taken from the government textbook. Competencies and learning outcomes must be added from the official NIE syllabus. A subject teacher on our team must check this file.",
+  "source": {
+    "title": "PLACEHOLDER: NIE Grade 11 Science syllabus",
+    "publisher": "National Institute of Education (NIE)",
+    "url": "",
+    "year": null
+  },
+  "textbook": {
+    "title": "Grade 11 Science textbook",
+    "publisher": "Educational Publications Department",
+    "url": "https://www.edupub.gov.lk"
+  },
+  "topics": [
+    {
+      "id": "g11-science-living-tissues",
+      "chapter": 1,
+      "unit": "living-tissues",
+      "title": "Living tissues",
+      "sections": [
+        "Plant tissues",
+        "Animal tissues"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-photosynthesis",
+      "chapter": 2,
+      "unit": "photosynthesis",
+      "title": "Photosynthesis",
+      "sections": [
+        "Factors that affect photosynthesis",
+        "Products of photosynthesis",
+        "Importance of photosynthesis"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-mixtures",
+      "chapter": 3,
+      "unit": "mixtures",
+      "title": "Mixtures",
+      "sections": [
+        "Type of mixtures",
+        "Composition of mixtures",
+        "Separation of compounds in mixtures"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-waves-and-their-applications",
+      "chapter": 4,
+      "unit": "waves-and-their-applications",
+      "title": "Waves and their applications",
+      "sections": [
+        "Mechanical Waves",
+        "Electromagnetic Waves",
+        "Sound"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-geometrical-optics",
+      "chapter": 5,
+      "unit": "geometrical-optics",
+      "title": "Geometrical Optics",
+      "sections": [
+        "Reflection of light",
+        "Curved (Spherical) Mirrors",
+        "Refraction of Light",
+        "Lenses"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-biological-processes-in-human-body",
+      "chapter": 6,
+      "unit": "biological-processes-in-human-body",
+      "title": "Biological processes in human body",
+      "sections": [
+        "Process of food digestion",
+        "Process of respiration",
+        "Process of excretion",
+        "Process of blood circulation",
+        "Coordination and homeostasis in human"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-acids-bases-and-salts",
+      "chapter": 7,
+      "unit": "acids-bases-and-salts",
+      "title": "Acids, bases and salts",
+      "sections": [
+        "Acids",
+        "Bases",
+        "Salts",
+        "Neutralisation"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-heat-changes-associated-with-chemical-reactions",
+      "chapter": 8,
+      "unit": "heat-changes-associated-with-chemical-reactions",
+      "title": "Heat changes associated with chemical reactions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-heat",
+      "chapter": 9,
+      "unit": "heat",
+      "title": "Heat",
+      "sections": [
+        "Temperature",
+        "Heat",
+        "Change of state of matter",
+        "Thermal expansion",
+        "Heat transfer"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-power-and-energy-of-electric-appliances",
+      "chapter": 10,
+      "unit": "power-and-energy-of-electric-appliances",
+      "title": "Power and Energy of Electric Appliances",
+      "sections": [
+        "Power output of an electric appliance",
+        "Electric energy consumed by electric appliances",
+        "Efficiency of electric appliances and conserving power",
+        "Home electric circuits",
+        "Measuring electric energy in kilowatt hours"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-electronics",
+      "chapter": 11,
+      "unit": "electronics",
+      "title": "Electronics",
+      "sections": [
+        "Introduction",
+        "p-n junction",
+        "p-n Junction diode",
+        "Rectification of Alternating Currents",
+        "Transistors"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-electrochemistry",
+      "chapter": 12,
+      "unit": "electrochemistry",
+      "title": "Electrochemistry",
+      "sections": [
+        "Electrochemical cells",
+        "Electrolysis",
+        "Corrosion of metals"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-electromagnetism-and-electromagnetic-induction",
+      "chapter": 13,
+      "unit": "electromagnetism-and-electromagnetic-induction",
+      "title": "Electromagnetism and Electromagnetic Induction",
+      "sections": [
+        "Magnetism",
+        "Magnetic effect of a current",
+        "Electromagnetic induction"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-hydrocarbons-and-their-derivatives",
+      "chapter": 14,
+      "unit": "hydrocarbons-and-their-derivatives",
+      "title": "Hydrocarbons and Their Derivatives",
+      "sections": [
+        "Hydrocarbons",
+        "Derivatives of ethene",
+        "Polymers"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-science-biosphere",
+      "chapter": 15,
+      "unit": "biosphere",
+      "title": "Biosphere",
+      "sections": [
+        "Organizational levels and interactions of biosphere",
+        "Mechanisms involve in maintaining the equilibrium of ecosystems",
+        "Different environmental pollutants and their effects",
+        "The factors that affect the life style of human and problems created",
+        "Sustainable development and environmental management"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    }
+  ]
+}

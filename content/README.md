@@ -9,7 +9,10 @@ and fix lessons without touching the website code.
 content/<language>/<level>/<subject>/grade-<number>/<order>-<unit>/
 ```
 
-Example: `content/si/ol/maths/grade-10/01-sets/`
+Example: `content/si/ol/maths/grade-10/18-sets/`
+
+The number is the chapter number in the textbook and in `syllabus.json`.
+Create units with `npm run new-unit` (see `docs/content-guide.md`).
 
 ## Files in every unit
 

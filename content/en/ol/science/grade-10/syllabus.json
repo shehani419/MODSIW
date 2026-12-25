@@ -1,0 +1,332 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Chapter list and sections taken from the government textbook. Competencies and learning outcomes must be added from the official NIE syllabus. A subject teacher on our team must check this file.",
+  "source": {
+    "title": "PLACEHOLDER: NIE Grade 10 Science syllabus",
+    "publisher": "National Institute of Education (NIE)",
+    "url": "",
+    "year": null
+  },
+  "textbook": {
+    "title": "Grade 10 Science textbook",
+    "publisher": "Educational Publications Department",
+    "url": "https://www.edupub.gov.lk"
+  },
+  "topics": [
+    {
+      "id": "g10-science-chemical-basis-of-life",
+      "chapter": 1,
+      "unit": "chemical-basis-of-life",
+      "title": "Chemical basis of life",
+      "sections": [
+        "Carbohydrates",
+        "Proteins",
+        "Lipids",
+        "Nucleic acids",
+        "Water",
+        "Minerals",
+        "Vitamins"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-motion-in-a-straight-line",
+      "chapter": 2,
+      "unit": "motion-in-a-straight-line",
+      "title": "Motion in a straight line",
+      "sections": [
+        "Distance and displacement",
+        "Speed",
+        "Velocity",
+        "Acceleration",
+        "Displacement - Time graphs",
+        "Velocity - Time graphs",
+        "Gravitational acceleration"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-structure-of-matter",
+      "chapter": 3,
+      "unit": "structure-of-matter",
+      "title": "Structure of matter",
+      "sections": [
+        "The planetary model of the atom",
+        "Electronic configuration",
+        "Modern periodic table",
+        "Isotopes",
+        "Patterns seen in the periodic table",
+        "Metals, non metals and metalloids",
+        "Chemical formulae"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-newtons-laws-of-motion",
+      "chapter": 4,
+      "unit": "newtons-laws-of-motion",
+      "title": "Newton's laws of motion",
+      "sections": [
+        "Nature of force and its effects",
+        "Momentum",
+        "Mass and weight"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-friction",
+      "chapter": 5,
+      "unit": "friction",
+      "title": "Friction",
+      "sections": [
+        "Nature of friction",
+        "Static, limiting and dynamic states of frictional forces",
+        "Factors affecting the limiting frictional force",
+        "Practical applications of friction"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-structure-and-functions-of-the-plant-and-animal-cell",
+      "chapter": 6,
+      "unit": "structure-and-functions-of-the-plant-and-animal-cell",
+      "title": "Structure and functions of the plant and animal cell",
+      "sections": [
+        "Basic unit of life",
+        "Concept of the cell",
+        "Structure of cells",
+        "Cell organelles and structures present in a cell",
+        "Cell growth and cell division"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-quantification-of-elements-and-compounds",
+      "chapter": 7,
+      "unit": "quantification-of-elements-and-compounds",
+      "title": "Quantification of elements and compounds",
+      "sections": [
+        "Relative atomic mass (Ar)",
+        "Relative molecular mass (Mr)",
+        "Avogadro constant",
+        "Mole"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-characteristics-of-organisms",
+      "chapter": 8,
+      "unit": "characteristics-of-organisms",
+      "title": "Characteristics of organisms",
+      "sections": [
+        "Cellular organization",
+        "Nutrition",
+        "Respiration",
+        "Irritability and Co-ordination",
+        "Excretion",
+        "Movement",
+        "Reproduction",
+        "Growth and Development"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-resultant-force",
+      "chapter": 9,
+      "unit": "resultant-force",
+      "title": "Resultant force",
+      "sections": [
+        "The resultant of several forces",
+        "Resultant of two collinear forces",
+        "Resultant of two parallel forces",
+        "Resultant of two inclined forces"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-chemical-bonds",
+      "chapter": 10,
+      "unit": "chemical-bonds",
+      "title": "Chemical bonds",
+      "sections": [
+        "Ionic bonds",
+        "Covalent bonds",
+        "Polarity of bonds",
+        "Intermolecular bonds",
+        "Properties of ionic and covalent compounds"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-turning-effect-of-a-force",
+      "chapter": 11,
+      "unit": "turning-effect-of-a-force",
+      "title": "Turning effect of a force",
+      "sections": [
+        "Moment",
+        "The couple of forces"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-equilibrium-of-forces",
+      "chapter": 12,
+      "unit": "equilibrium-of-forces",
+      "title": "Equilibrium of forces",
+      "sections": [
+        "Introduction to equilibrium of forces",
+        "Equilibrium of a body under two forces",
+        "Equilibrium of a body under three coplanar parallel forces",
+        "Equilibrium of a body under three forces that are not parallel"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-the-world-of-life",
+      "chapter": 13,
+      "unit": "the-world-of-life",
+      "title": "The world of life",
+      "sections": [
+        "Classification of organisms",
+        "Nomenclature of organisms"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-continuity-of-life",
+      "chapter": 14,
+      "unit": "continuity-of-life",
+      "title": "Continuity of life",
+      "sections": [
+        "Reproduction",
+        "Reproduction of plants",
+        "Reproduction of man",
+        "Sexually transmitted diseases"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-hydrostatic-pressure-and-its-applications",
+      "chapter": 15,
+      "unit": "hydrostatic-pressure-and-its-applications",
+      "title": "Hydrostatic pressure and its applications",
+      "sections": [
+        "Pressure",
+        "Hydrostatic pressure",
+        "Transmission of pressure through liquids",
+        "Pressure due to gases"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-changes-in-matter",
+      "chapter": 16,
+      "unit": "changes-in-matter",
+      "title": "Changes in matter",
+      "sections": [
+        "Chemical changes",
+        "Chemical equations",
+        "Reactivity of metals",
+        "Activity series",
+        "Gases - their preparation, properties and uses"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-rate-of-reactions",
+      "chapter": 17,
+      "unit": "rate-of-reactions",
+      "title": "Rate of reactions",
+      "sections": [
+        "Factors that affect the rate of reactions"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-work-energy-and-power",
+      "chapter": 18,
+      "unit": "work-energy-and-power",
+      "title": "Work, energy and power",
+      "sections": [
+        "Work",
+        "Energy",
+        "Power"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-current-electricity",
+      "chapter": 19,
+      "unit": "current-electricity",
+      "title": "Current electricity",
+      "sections": [
+        "Static electricity and current electricity",
+        "Electricity flowing through conductors",
+        "Potential difference and the electromotive force",
+        "Relationship between the current flowing through a conductor and potential difference across the conductor",
+        "Factors affecting the resistance of a conductor",
+        "Resistors",
+        "Combination of resistors"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-science-inheritance",
+      "chapter": 20,
+      "unit": "inheritance",
+      "title": "Inheritance",
+      "sections": [
+        "Diversity among organisms",
+        "Mendel's experiments about inheritance",
+        "Basic concepts of genetics",
+        "Heredity of human",
+        "Sex determination of human",
+        "Human inherited disorders",
+        "Genetic engineering"
+      ],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    }
+  ]
+}

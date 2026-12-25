@@ -2,23 +2,337 @@
   "status": "draft",
   "checkedBy": null,
   "checkedOn": null,
-  "note": "Our own short summary of the official syllabus, written by the team. Link to the official document. Do not paste the whole document.",
+  "note": "Chapter list and sections taken from the government textbook. Competencies and learning outcomes must be added from the official NIE syllabus. A subject teacher on our team must check this file.",
   "source": {
-    "title": "PLACEHOLDER: 10 ශ්‍රේණිය ගණිතය විෂය නිර්දේශය",
+    "title": "PLACEHOLDER: NIE Grade 10 Mathematics syllabus",
     "publisher": "National Institute of Education (NIE)",
     "url": "",
     "year": null
   },
+  "textbook": {
+    "title": "10 ශ්‍රේණිය ගණිතය පෙළපොත",
+    "publisher": "Educational Publications Department",
+    "url": "https://www.edupub.gov.lk"
+  },
   "topics": [
     {
+      "id": "g10-maths-perimeter",
+      "chapter": 1,
+      "unit": "perimeter",
+      "title": "පරිමිතිය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-square-root",
+      "chapter": 2,
+      "unit": "square-root",
+      "title": "වර්ගමූලය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-fractions",
+      "chapter": 3,
+      "unit": "fractions",
+      "title": "භාග",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-binomial-expressions",
+      "chapter": 4,
+      "unit": "binomial-expressions",
+      "title": "ද්විපද ප්‍රකාශන",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-congruence-of-triangles",
+      "chapter": 5,
+      "unit": "congruence-of-triangles",
+      "title": "ත්‍රිකෝණ අංගසාම්‍යය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-area",
+      "chapter": 6,
+      "unit": "area",
+      "title": "වර්ගඵලය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-factors-of-quadratic-expressions",
+      "chapter": 7,
+      "unit": "factors-of-quadratic-expressions",
+      "title": "වර්ගජ ප්‍රකාශනවල සාධක",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-triangles-1",
+      "chapter": 8,
+      "unit": "triangles-1",
+      "title": "ත්‍රිකෝණ I",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-triangles-2",
+      "chapter": 9,
+      "unit": "triangles-2",
+      "title": "ත්‍රිකෝණ II",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-inverse-proportions",
+      "chapter": 10,
+      "unit": "inverse-proportions",
+      "title": "ප්‍රතිලෝම සමානුපාත",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-data-representation",
+      "chapter": 11,
+      "unit": "data-representation",
+      "title": "දත්ත නිරූපණය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-least-common-multiple-of-algebraic-expressions",
+      "chapter": 12,
+      "unit": "least-common-multiple-of-algebraic-expressions",
+      "title": "වීජීය ප්‍රකාශනවල කුඩා ම පොදු ගුණාකාරය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-algebraic-fractions",
+      "chapter": 13,
+      "unit": "algebraic-fractions",
+      "title": "වීජීය භාග",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-percentages",
+      "chapter": 14,
+      "unit": "percentages",
+      "title": "ප්‍රතිශත",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-equations",
+      "chapter": 15,
+      "unit": "equations",
+      "title": "සමීකරණ",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-parallelograms-1",
+      "chapter": 16,
+      "unit": "parallelograms-1",
+      "title": "සමාන්තරාස්‍ර I",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-parallelograms-2",
+      "chapter": 17,
+      "unit": "parallelograms-2",
+      "title": "සමාන්තරාස්‍ර II",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
       "id": "g10-maths-sets",
+      "chapter": 18,
       "unit": "sets",
       "title": "කුලක",
-      "competency": "PLACEHOLDER: නිපුණතාව මෙහි ලියන්න",
-      "learningOutcomes": [
-        "PLACEHOLDER: ඉගෙනුම් ඵලය 1",
-        "PLACEHOLDER: ඉගෙනුම් ඵලය 2"
-      ],
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-logarithms-1",
+      "chapter": 19,
+      "unit": "logarithms-1",
+      "title": "ලඝුගණක I",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-logarithms-2",
+      "chapter": 20,
+      "unit": "logarithms-2",
+      "title": "ලඝුගණක II",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-graphs",
+      "chapter": 21,
+      "unit": "graphs",
+      "title": "ප්‍රස්තාර",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-rate",
+      "chapter": 22,
+      "unit": "rate",
+      "title": "ශීඝ්‍රතාව",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-formulae",
+      "chapter": 23,
+      "unit": "formulae",
+      "title": "සූත්‍ර",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-arithmetic-progressions",
+      "chapter": 24,
+      "unit": "arithmetic-progressions",
+      "title": "සමාන්තර ශ්‍රේඪී",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-algebraic-inequalities",
+      "chapter": 25,
+      "unit": "algebraic-inequalities",
+      "title": "වීජීය අසමානතා",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-frequency-distributions",
+      "chapter": 26,
+      "unit": "frequency-distributions",
+      "title": "සංඛ්‍යාත ව්‍යාප්ති",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-chords-of-a-circle",
+      "chapter": 27,
+      "unit": "chords-of-a-circle",
+      "title": "වෘත්තයක ජ්‍යා",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-constructions",
+      "chapter": 28,
+      "unit": "constructions",
+      "title": "නිර්මාණ",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-surface-area-and-volume",
+      "chapter": 29,
+      "unit": "surface-area-and-volume",
+      "title": "පෘෂ්ඨ වර්ගඵලය හා පරිමාව",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-probability",
+      "chapter": 30,
+      "unit": "probability",
+      "title": "සම්භාවිතාව",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-angles-in-a-circle",
+      "chapter": 31,
+      "unit": "angles-in-a-circle",
+      "title": "වෘත්තයක කෝණ",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-scale-diagrams",
+      "chapter": 32,
+      "unit": "scale-diagrams",
+      "title": "පරිමාණ රූප",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
       "periods": null
     }
   ]

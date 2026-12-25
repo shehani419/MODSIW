@@ -1,0 +1,269 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Chapter list and sections taken from the government textbook. Competencies and learning outcomes must be added from the official NIE syllabus. A subject teacher on our team must check this file.",
+  "source": {
+    "title": "PLACEHOLDER: NIE Grade 11 Mathematics syllabus",
+    "publisher": "National Institute of Education (NIE)",
+    "url": "",
+    "year": null
+  },
+  "textbook": {
+    "title": "11 ශ්‍රේණිය ගණිතය පෙළපොත",
+    "publisher": "Educational Publications Department",
+    "url": "https://www.edupub.gov.lk"
+  },
+  "topics": [
+    {
+      "id": "g11-maths-real-numbers",
+      "chapter": 1,
+      "unit": "real-numbers",
+      "title": "තාත්වික සංඛ්‍යා",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-indices-and-logarithms-1",
+      "chapter": 2,
+      "unit": "indices-and-logarithms-1",
+      "title": "දර්ශක හා ලඝුගණක I",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-indices-and-logarithms-2",
+      "chapter": 3,
+      "unit": "indices-and-logarithms-2",
+      "title": "දර්ශක හා ලඝුගණක II",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-surface-area-of-solids",
+      "chapter": 4,
+      "unit": "surface-area-of-solids",
+      "title": "ඝන වස්තුවල පෘෂ්ඨ වර්ගඵලය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-volume-of-solids",
+      "chapter": 5,
+      "unit": "volume-of-solids",
+      "title": "ඝන වස්තුවල පරිමාව",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-binomial-expressions",
+      "chapter": 6,
+      "unit": "binomial-expressions",
+      "title": "ද්විපද ප්‍රකාශන",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-algebraic-fractions",
+      "chapter": 7,
+      "unit": "algebraic-fractions",
+      "title": "වීජීය භාග",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-areas-of-plane-figures-between-parallel-lines",
+      "chapter": 8,
+      "unit": "areas-of-plane-figures-between-parallel-lines",
+      "title": "සමාන්තර රේඛා අතර තල රූපවල වර්ගඵලය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-percentages",
+      "chapter": 9,
+      "unit": "percentages",
+      "title": "ප්‍රතිශත",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-share-market",
+      "chapter": 10,
+      "unit": "share-market",
+      "title": "කොටස් වෙළෙඳපොළ",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-the-midpoint-theorem",
+      "chapter": 11,
+      "unit": "the-midpoint-theorem",
+      "title": "මධ්‍ය ලක්ෂ්‍ය ප්‍රමේයය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-graphs",
+      "chapter": 12,
+      "unit": "graphs",
+      "title": "ප්‍රස්තාර",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-equations",
+      "chapter": 13,
+      "unit": "equations",
+      "title": "සමීකරණ",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-equiangular-triangles",
+      "chapter": 14,
+      "unit": "equiangular-triangles",
+      "title": "සමකෝණික ත්‍රිකෝණ",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-data-representation-and-interpretation",
+      "chapter": 15,
+      "unit": "data-representation-and-interpretation",
+      "title": "දත්ත නිරූපණය හා අර්ථකථනය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-geometric-progressions",
+      "chapter": 16,
+      "unit": "geometric-progressions",
+      "title": "ගුණෝත්තර ශ්‍රේඪී",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-pythagoras-theorem",
+      "chapter": 17,
+      "unit": "pythagoras-theorem",
+      "title": "පයිතගරස් ප්‍රමේයය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-trigonometry",
+      "chapter": 18,
+      "unit": "trigonometry",
+      "title": "ත්‍රිකෝණමිතිය",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-matrices",
+      "chapter": 19,
+      "unit": "matrices",
+      "title": "න්‍යාස",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-inequalities",
+      "chapter": 20,
+      "unit": "inequalities",
+      "title": "අසමානතා",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-cyclic-quadrilaterals",
+      "chapter": 21,
+      "unit": "cyclic-quadrilaterals",
+      "title": "වෘත්ත චතුරස්‍ර",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-tangents",
+      "chapter": 22,
+      "unit": "tangents",
+      "title": "ස්පර්ශක",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-constructions",
+      "chapter": 23,
+      "unit": "constructions",
+      "title": "නිර්මාණ",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-sets",
+      "chapter": 24,
+      "unit": "sets",
+      "title": "කුලක",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g11-maths-probability",
+      "chapter": 25,
+      "unit": "probability",
+      "title": "සම්භාවිතාව",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    }
+  ]
+}

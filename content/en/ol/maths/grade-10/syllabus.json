@@ -1,0 +1,339 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Chapter list and sections taken from the government textbook. Competencies and learning outcomes must be added from the official NIE syllabus. A subject teacher on our team must check this file.",
+  "source": {
+    "title": "PLACEHOLDER: NIE Grade 10 Mathematics syllabus",
+    "publisher": "National Institute of Education (NIE)",
+    "url": "",
+    "year": null
+  },
+  "textbook": {
+    "title": "Grade 10 Mathematics textbook",
+    "publisher": "Educational Publications Department",
+    "url": "https://www.edupub.gov.lk"
+  },
+  "topics": [
+    {
+      "id": "g10-maths-perimeter",
+      "chapter": 1,
+      "unit": "perimeter",
+      "title": "Perimeter",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-square-root",
+      "chapter": 2,
+      "unit": "square-root",
+      "title": "Square Root",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-fractions",
+      "chapter": 3,
+      "unit": "fractions",
+      "title": "Fractions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-binomial-expressions",
+      "chapter": 4,
+      "unit": "binomial-expressions",
+      "title": "Binomial Expressions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-congruence-of-triangles",
+      "chapter": 5,
+      "unit": "congruence-of-triangles",
+      "title": "Congruence of Triangles",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-area",
+      "chapter": 6,
+      "unit": "area",
+      "title": "Area",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-factors-of-quadratic-expressions",
+      "chapter": 7,
+      "unit": "factors-of-quadratic-expressions",
+      "title": "Factors of Quadratic Expressions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-triangles-1",
+      "chapter": 8,
+      "unit": "triangles-1",
+      "title": "Triangles I",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-triangles-2",
+      "chapter": 9,
+      "unit": "triangles-2",
+      "title": "Triangles II",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-inverse-proportions",
+      "chapter": 10,
+      "unit": "inverse-proportions",
+      "title": "Inverse Proportions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-data-representation",
+      "chapter": 11,
+      "unit": "data-representation",
+      "title": "Data Representation",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-least-common-multiple-of-algebraic-expressions",
+      "chapter": 12,
+      "unit": "least-common-multiple-of-algebraic-expressions",
+      "title": "Least Common Multiple of Algebraic Expressions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-algebraic-fractions",
+      "chapter": 13,
+      "unit": "algebraic-fractions",
+      "title": "Algebraic Fractions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-percentages",
+      "chapter": 14,
+      "unit": "percentages",
+      "title": "Percentages",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-equations",
+      "chapter": 15,
+      "unit": "equations",
+      "title": "Equations",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-parallelograms-1",
+      "chapter": 16,
+      "unit": "parallelograms-1",
+      "title": "Parallelograms I",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-parallelograms-2",
+      "chapter": 17,
+      "unit": "parallelograms-2",
+      "title": "Parallelograms II",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-sets",
+      "chapter": 18,
+      "unit": "sets",
+      "title": "Sets",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-logarithms-1",
+      "chapter": 19,
+      "unit": "logarithms-1",
+      "title": "Logarithms I",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-logarithms-2",
+      "chapter": 20,
+      "unit": "logarithms-2",
+      "title": "Logarithms II",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-graphs",
+      "chapter": 21,
+      "unit": "graphs",
+      "title": "Graphs",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-rate",
+      "chapter": 22,
+      "unit": "rate",
+      "title": "Rate",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-formulae",
+      "chapter": 23,
+      "unit": "formulae",
+      "title": "Formulae",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-arithmetic-progressions",
+      "chapter": 24,
+      "unit": "arithmetic-progressions",
+      "title": "Arithmetic Progressions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-algebraic-inequalities",
+      "chapter": 25,
+      "unit": "algebraic-inequalities",
+      "title": "Algebraic Inequalities",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-frequency-distributions",
+      "chapter": 26,
+      "unit": "frequency-distributions",
+      "title": "Frequency Distributions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-chords-of-a-circle",
+      "chapter": 27,
+      "unit": "chords-of-a-circle",
+      "title": "Chords of a Circle",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-constructions",
+      "chapter": 28,
+      "unit": "constructions",
+      "title": "Constructions",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-surface-area-and-volume",
+      "chapter": 29,
+      "unit": "surface-area-and-volume",
+      "title": "Surface Area and Volume",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-probability",
+      "chapter": 30,
+      "unit": "probability",
+      "title": "Probability",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-angles-in-a-circle",
+      "chapter": 31,
+      "unit": "angles-in-a-circle",
+      "title": "Angles in a Circle",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    },
+    {
+      "id": "g10-maths-scale-diagrams",
+      "chapter": 32,
+      "unit": "scale-diagrams",
+      "title": "Scale Diagrams",
+      "sections": [],
+      "competency": "",
+      "learningOutcomes": [],
+      "periods": null
+    }
+  ]
+}

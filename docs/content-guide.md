@@ -2,6 +2,17 @@
 
 For our development team, who write all the content on the site.
 
+## Using the textbooks
+
+The government textbooks (Educational Publications Department) are our
+reference for the chapter order, what each chapter covers, and the correct
+terms in Sinhala and English.
+
+- Write everything in **our own words**. Do not copy the textbook's text,
+  examples, exercises or diagrams.
+- Never put the textbook PDFs in the project. If you keep them inside the
+  project folder, put them in `reference/`, which git ignores.
+
 ## Writing style
 
 - Use simple words and short sentences.
@@ -14,12 +25,19 @@ For our development team, who write all the content on the site.
 
 ## Adding a new unit
 
-1. Find the right folder, for example
-   `content/si/ol/maths/grade-10/`.
-2. Copy the `01-sets` folder and rename it. Use the next number and a short
-   English name in lowercase, like `02-logarithms`.
-3. Open `meta.json`. Change `id`, `unit`, `order`, `title`, `summary` and
-   `keywords`. Leave `status` as `"draft"`.
+Every unit is a chapter in the grade's `syllabus.json`.
+
+1. List the chapters of a grade:
+   ```
+   npm run new-unit -- si ol maths 10
+   ```
+2. Create the unit from its chapter:
+   ```
+   npm run new-unit -- si ol maths 10 logarithms-1
+   ```
+   The folder is named with the chapter number, like `19-logarithms-1`.
+3. Open `meta.json`. Fill in `summary` and `keywords`. Leave `status` as
+   `"draft"`.
 4. Write `lesson.md`, `questions.md` and `fact-cards.md`.
 5. Add YouTube video IDs to `videos.json`. The ID is the part after `v=` in
    the link.
@@ -74,6 +92,11 @@ Besides units, each grade and subject has files the dashboard and the AI use.
 
 Our own short summary of the official NIE syllabus for this grade. The AI
 paper creator and Ask AI follow it.
+
+The chapter lists (`chapter`, `title`, `sections`) were taken from the
+textbooks. The team still needs to add each topic's `competency` and
+`learningOutcomes` from the official NIE syllabus, and the syllabus link in
+`source.url`.
 
 - Write the summary in our own words. Do not paste the whole official
   document. Put its link in `source.url`.

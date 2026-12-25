@@ -35,6 +35,54 @@ describe("syllabus files", () => {
   }
 });
 
+describe("syllabus chapters", () => {
+  const files = walk(CONTENT, "syllabus.json");
+
+  for (const file of files) {
+    it(`${rel(file)} numbers its chapters 1, 2, 3... in order`, () => {
+      const chapters = read(file).topics.map((t: { chapter: number }) => t.chapter);
+      expect(chapters).toEqual(chapters.map((_: number, i: number) => i + 1));
+    });
+
+    it(`${rel(file)} uses safe, unreserved unit names`, () => {
+      for (const t of read(file).topics) {
+        if (t.unit === null) continue;
+        expect(t.unit).toMatch(/^[a-z0-9-]+$/);
+        expect(RESERVED_UNIT_NAMES).not.toContain(t.unit);
+      }
+    });
+  }
+
+  it("every language has the same chapters for a grade", () => {
+    // content/<lang>/<level>/<subject>/grade-<n>/syllabus.json
+    const byGrade = new Map<string, Map<string, string[]>>();
+    for (const file of files) {
+      const [lang, ...rest] = rel(file).split("/");
+      const key = rest.join("/");
+      const units = read(file).topics.map((t: { unit: string }) => t.unit);
+      if (!byGrade.has(key)) byGrade.set(key, new Map());
+      byGrade.get(key)!.set(lang, units);
+    }
+    for (const [key, langs] of byGrade) {
+      const [first, ...others] = [...langs.values()];
+      for (const other of others) expect(other, key).toEqual(first);
+    }
+  });
+
+  it("every unit matches a syllabus chapter, in the same order", () => {
+    for (const metaFile of walk(CONTENT, "meta.json")) {
+      const meta = read(metaFile);
+      const syllabusFile = path.join(path.dirname(path.dirname(metaFile)), "syllabus.json");
+      if (!fs.existsSync(syllabusFile)) continue;
+      const topic = read(syllabusFile).topics.find((t: { unit: string }) => t.unit === meta.unit);
+      expect(topic, `${rel(metaFile)} has no syllabus chapter`).toBeTruthy();
+      expect(meta.order, rel(metaFile)).toBe(topic.chapter);
+      const folder = path.basename(path.dirname(metaFile));
+      expect(folder, rel(metaFile)).toBe(`${String(topic.chapter).padStart(2, "0")}-${meta.unit}`);
+    }
+  });
+});
+
 describe("paper format files", () => {
   for (const file of walk(CONTENT, "paper-format.json")) {
     it(`${rel(file)} is valid`, () => {
@@ -100,7 +148,7 @@ describe("loaders hide drafts", () => {
     vi.stubEnv("NODE_ENV", "development");
     vi.stubEnv("SHOW_DRAFTS", "true");
     const { getSyllabus, getPaperFormat, listPastPapers } = await import("@/lib/content");
-    expect(getSyllabus(address)?.topics[0].unit).toBe("sets");
+    expect(getSyllabus(address)?.topics.find((t) => t.unit === "sets")?.chapter).toBe(18);
     expect(getPaperFormat(address)?.parts.length).toBe(2);
     expect(listPastPapers(address)?.papers).toEqual([]);
   });
