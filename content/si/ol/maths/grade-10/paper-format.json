@@ -1,0 +1,23 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "What a model paper for this grade looks like. PLACEHOLDER: the team must fill this in from the official exam or term test format. The AI paper creator follows it.",
+  "durationMinutes": null,
+  "parts": [
+    {
+      "id": "part-1",
+      "title": "PLACEHOLDER: I කොටස",
+      "questionType": "short-answer",
+      "questions": null,
+      "marksEach": null
+    },
+    {
+      "id": "part-2",
+      "title": "PLACEHOLDER: II කොටස",
+      "questionType": "structured",
+      "questions": null,
+      "marksEach": null
+    }
+  ]
+}

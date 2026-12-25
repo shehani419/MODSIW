@@ -1,7 +1,7 @@
 # Past papers policy
 
-1. **Link, do not copy.** We link to past papers where their publisher has
-   put them online.
+1. **Link, do not copy.** We link to past papers and marking schemes where
+   their publisher has put them online.
 2. **Copies need written permission.** We store a copy only if the copyright
    owner has given us written permission. Keep a record of that permission
    and put its reference in `permissionRef`.
