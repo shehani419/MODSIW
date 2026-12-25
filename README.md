@@ -109,7 +109,7 @@ MODSIW/
 ├── src/
 │   ├── app/               Website pages
 │   ├── components/        Reusable parts: icons, video player, progress
-│   ├── tutor/             AI tutor, server only 🚧
+│   ├── tutor/             AI paper creator and Ask AI, server only
 │   ├── lib/               Shared helpers: config, words, content, Markdown
 │   └── proxy.ts           Sends "/" to the Sinhala home page
 ├── supabase/              Database and search 🚧
@@ -132,7 +132,7 @@ Each main folder has its own `README.md` that says what it is for.
 - **`src/app/`**: the pages: home, subject dashboard tabs and units.
 - **`src/components/`**: parts used on many pages, like the video player
   and the progress button.
-- **`src/tutor/`**: the AI tutor. Runs on the server only. 🚧
+- **`src/tutor/`**: the AI paper creator and Ask AI. Runs on the server only. The pages that use it are not built yet.
 - **`src/lib/`**: helpers for reading config, words and content, and for
   turning lessons into web pages.
 - **`supabase/`**: kept for later, if search needs a database. 🚧
@@ -232,7 +232,7 @@ Other commands:
 | `npm run lint` | Checks the code style |
 | `npm run build` | Builds the website for the live server |
 
-The AI parts will need a Claude API key in `.env.local`. 🚧
+The AI parts need a Claude API key: put `ANTHROPIC_API_KEY` in `.env.local`. Without it, AI features say "not ready".
 
 ## Roadmap
 
@@ -251,6 +251,7 @@ The AI parts will need a Claude API key in `.env.local`. 🚧
 - Wider layout on computer screens
 
 **Stage 3: AI** 🚧 (needs a Claude API key)
+- AI foundation: subject lock, syllabus grounding, cost limits, AI label ✅
 - Paper creator: model papers and questions that follow the syllabus
 - Ask AI: answers about the chosen subject only, following the syllabus
 

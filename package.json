@@ -12,12 +12,14 @@
     "new-unit": "node scripts/new-unit.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
     "katex": "^0.19.1",
     "marked": "^18.4.4",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/katex": "^0.16.8",

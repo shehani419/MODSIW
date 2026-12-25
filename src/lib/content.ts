@@ -182,6 +182,21 @@ export function getUnit(address: UnitAddress, unit: string): Unit | undefined {
   return result;
 }
 
+/**
+ * A unit's lesson and fact cards as Markdown, for the AI to read.
+ * Only parts students may see are included.
+ */
+export function getUnitSourceText(address: UnitAddress, unit: string): string | undefined {
+  const unitDir = findUnit(address, unit);
+  if (!unitDir) return undefined;
+  const meta = readMeta(unitDir);
+  if (!meta || !isVisible(meta.status)) return undefined;
+  const parts = ["lesson.md", "fact-cards.md"]
+    .map((name) => readMarkdownPart(unitDir, name)?.body.trim())
+    .filter((body): body is string => !!body);
+  return parts.join("\n\n");
+}
+
 // ---- Grade and subject files: syllabus, paper format, past papers ----
 
 export type SyllabusTopic = {

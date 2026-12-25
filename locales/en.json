@@ -94,5 +94,18 @@
     "loading": "Loading...",
     "offline": "No internet connection",
     "notFound": "This page was not found"
+  },
+  "ai": {
+    "label": "Made by AI from the syllabus. Check before use.",
+    "offTopic": "I can only help with this subject and grade. Please ask a question about this subject.",
+    "errors": {
+      "notConfigured": "The AI helper is not ready yet.",
+      "notReady": "Teachers have not checked the syllabus for this grade yet. Please check again later.",
+      "badRequest": "Please check your request and try again.",
+      "rateLimited": "You have used all your tries for this hour. Please try again later.",
+      "busy": "The AI helper is busy now. Please try again later.",
+      "refused": "I cannot help with this request.",
+      "failed": "Something went wrong. Please try again."
+    }
   }
 }
