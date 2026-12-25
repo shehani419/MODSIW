@@ -9,9 +9,16 @@
     "askTutor": "Ask the tutor",
     "back": "Back"
   },
+  "home": {
+    "chooseSubject": "Choose a subject and grade",
+    "continue": "Continue learning"
+  },
   "search": {
     "placeholder": "Search for a lesson or a word",
     "noResults": "Nothing found"
+  },
+  "unitList": {
+    "empty": "No lessons yet. Please check again later."
   },
   "unit": {
     "lesson": "Lesson",
@@ -19,7 +26,14 @@
     "modelQuestions": "Model questions",
     "workedAnswer": "Worked answer",
     "pastPapers": "Past papers",
-    "factCards": "Fact cards"
+    "factCards": "Fact cards",
+    "playVideo": "Play video",
+    "openPaper": "Open the paper",
+    "questionNumbers": "Questions",
+    "markFinished": "I finished this unit",
+    "finished": "Finished",
+    "draft": "DRAFT",
+    "draftBanner": "DRAFT: not checked by a teacher yet. Students cannot see this."
   },
   "tutor": {
     "title": "Tutor",

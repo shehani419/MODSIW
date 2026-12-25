@@ -4,9 +4,9 @@ A free learning website for Sri Lankan O/L students.
 
 [සිංහලෙන් කියවන්න (Read in Sinhala)](README.si.md)
 
-> **Project status: planning.** Only the folder structure, language files and
-> one sample unit exist. The website itself is **not built yet**.
-> Parts that are not built yet are marked 🚧.
+> **Project status: early building.** The student pages work, using the
+> sample "Sets" unit. The teacher dashboard, search and AI tutor are
+> **not built yet**. Parts that are not built yet are marked 🚧.
 
 ## What this project is
 
@@ -24,17 +24,35 @@ The website is in **Sinhala first**, then English, then Tamil.
 
 ## Features
 
+The website has two dashboards: one for **students** (no login) and one for
+**teachers** (with login).
+
+### Student dashboard
+
 | Feature | Status |
 | --- | --- |
-| Lessons ordered by level › subject › grade › unit | 🚧 Not built yet (sample content only) |
-| Short lessons with formulas (KaTeX) | 🚧 Not built yet |
-| YouTube videos, played in YouTube's own player | 🚧 Not built yet |
-| Model questions with a hint, then a worked answer | 🚧 Not built yet |
-| Links to past papers | 🚧 Not built yet |
-| Fact cards with SVG diagrams | 🚧 Not built yet |
+| Lessons ordered by level › subject › grade › unit | ✅ Built (sample content only) |
+| Short lessons with formulas (KaTeX) | ✅ Built |
+| YouTube videos, played in YouTube's own player | ✅ Built (loads only after a tap) |
+| Model questions with a hint, then a worked answer | ✅ Built (works without JavaScript) |
+| Links to past papers | ✅ Built |
+| Fact cards with SVG diagrams | ✅ Built |
+| Progress saved on the student's own phone | ✅ Built |
+| Sinhala and English | ✅ Built. Words are a first draft. |
+| Tamil | Words drafted, turned off until a Tamil speaker checks them |
 | Search | 🚧 Not built yet |
 | AI tutor that answers only from checked content | 🚧 Not built yet |
-| Sinhala, English and Tamil | Language files: first draft. Website: 🚧 |
+
+### Teacher dashboard 🚧
+
+| Feature | Status |
+| --- | --- |
+| Teacher login | 🚧 Not built yet |
+| Write and edit units, and mark them teacher-checked | 🚧 Not built yet |
+| Question bank with hints and worked answers | 🚧 Not built yet |
+| Create model papers from the question bank, and print them | 🚧 Not built yet |
+| Search past papers by year, topic and question number (links only) | 🚧 Not built yet |
+| Get AI-drafted answers for questions, saved as draft until checked | 🚧 Not built yet |
 
 Subjects in the first version: **Maths** and **Science**.
 Other subjects and A/L will come later.
@@ -58,14 +76,16 @@ Other subjects and A/L will come later.
 - No student accounts in the first version.
 - No secret keys in the code.
 
-## Technology (planned)
+## Technology
 
-- **Next.js** with **TypeScript**: the website
-- **Supabase**: the database and search
-- **KaTeX**: maths formulas
-- **SVG**: diagrams
-- **Claude API**: the AI tutor, called only from the server
-- **Noto Sans Sinhala / Noto Sans Tamil**: fonts that show the letters correctly
+- **Next.js 16** with **TypeScript**: the website ✅
+- **KaTeX**: maths formulas ✅
+- **SVG**: diagrams ✅
+- **Noto Sans Sinhala / Tamil**: fonts that show the letters correctly, served
+  from our own site ✅
+- **Vitest**: automatic tests ✅
+- **Supabase**: the database, teacher login and search 🚧
+- **Claude API**: AI answers and the AI tutor, called only from the server 🚧
 
 ## Folder structure
 
@@ -73,22 +93,24 @@ Other subjects and A/L will come later.
 MODSIW/
 ├── README.md              This file (English)
 ├── README.si.md           This file in Sinhala
-├── .env.example           List of secret settings, with empty values
+├── .env.example           List of settings, with empty values
 ├── .gitignore             Keeps real .env files out of git
+├── package.json           Packages and commands (npm run dev, npm test)
 │
 ├── config/                Lists of languages, levels and subjects
 ├── locales/               Button and menu words: si.json, en.json, ta.json
 ├── content/               All lessons, separate from the code
 │   └── si/ol/maths/grade-10/01-sets/   The sample unit
 ├── src/
-│   ├── app/               Website pages 🚧
-│   ├── components/        Reusable parts like buttons and cards 🚧
+│   ├── app/               Website pages (student pages built)
+│   ├── components/        Reusable parts: icons, video player, progress
 │   ├── tutor/             AI tutor, server only 🚧
-│   └── lib/               Shared helpers 🚧
+│   ├── lib/               Shared helpers: config, words, content, Markdown
+│   └── proxy.ts           Sends "/" to the Sinhala home page
 ├── supabase/              Database and search 🚧
 │   └── migrations/        Database tables 🚧
-├── public/fonts/          Sinhala and Tamil fonts 🚧
-├── tests/                 Automatic checks 🚧
+├── public/fonts/          Only for fonts not on Google Fonts (empty)
+├── tests/                 Automatic checks
 └── docs/                  Guides for teachers and developers
 ```
 
@@ -102,14 +124,14 @@ Each main folder has its own `README.md` that says what it is for.
 - **`locales/`**: every word on a button, menu or message, in each language.
 - **`content/`**: the lessons. Folders go in this order:
   `language / level / subject / grade / unit`.
-- **`src/app/`**: the pages students visit. 🚧
+- **`src/app/`**: the pages. Student pages are built. Teacher pages 🚧.
 - **`src/components/`**: parts used on many pages, like the video player
-  and question cards. 🚧
+  and the progress button.
 - **`src/tutor/`**: the AI tutor. Runs on the server only. 🚧
-- **`src/lib/`**: helpers for reading config, words and content. 🚧
-- **`supabase/`**: database tables and search. 🚧
-- **`public/fonts/`**: font files. 🚧
-- **`tests/`**: checks that keep the site correct. 🚧
+- **`src/lib/`**: helpers for reading config, words and content, and for
+  turning lessons into web pages.
+- **`supabase/`**: database tables, teacher login and search. 🚧
+- **`tests/`**: checks that keep the site correct.
 - **`docs/`**: guides, including how to write content and the past papers
   rule.
 
@@ -127,7 +149,8 @@ content/si/ol/maths/grade-10/01-sets/
     └── venn-diagram.svg
 ```
 
-All files in the sample unit are placeholders marked `"draft"`.
+All files in the sample unit are placeholders marked `"draft"`. Students
+cannot see them yet. See "Run the website" below to preview them.
 
 ## How to add a new unit
 
@@ -138,76 +161,91 @@ All files in the sample unit are placeholders marked `"draft"`.
    `keywords`. Keep `status` as `"draft"`.
 4. Write the lesson, questions and fact cards.
 5. Add YouTube video IDs and past paper links.
-6. Ask a teacher to check every file. The teacher changes `status` to
+6. Run `npm test` to check the unit.
+7. Ask a teacher to check every file. The teacher changes `status` to
    `"teacher-checked"` and adds their name and the date.
 
 Full guide: [docs/content-guide.md](docs/content-guide.md)
+
+Later, teachers will do this in the teacher dashboard instead. 🚧
 
 ## How to add a language
 
 1. Add it to `config/languages.json` with `"enabled": false`.
 2. Copy `locales/en.json` to `locales/<code>.json` and translate the values.
-   Keep the keys the same.
-3. Add a font that shows the script correctly.
+   Keep the keys the same. `npm test` checks this.
+3. If the script needs a new font, add it in `src/app/[lang]/layout.tsx`.
 4. Add content in `content/<code>/`.
 5. Have a speaker check the words and a teacher check the content.
 6. Set `"enabled": true`.
 
 Full guide: [docs/adding-a-language.md](docs/adding-a-language.md)
 
-## Setup steps (planned) 🚧
-
-> These steps will work once the website is built. They do not work yet.
+## Run the website
 
 1. Install [Node.js](https://nodejs.org/) (LTS version).
 2. Get the code:
    ```
-   git clone <repository-url>
+   git clone https://github.com/shehani419/MODSIW.git
    cd MODSIW
    ```
 3. Install packages:
    ```
    npm install
    ```
-4. Copy the settings file and fill in your own keys:
+4. Copy the settings file:
    ```
    cp .env.example .env.local
    ```
-   Never commit `.env.local`.
-5. Create a Supabase project and run the database migrations.
-6. Start the website:
+   Never commit `.env.local`. To see draft content while writing, set
+   `SHOW_DRAFTS=true` in it.
+5. Start the website:
    ```
    npm run dev
    ```
-7. Open http://localhost:3000
+6. Open http://localhost:3000
+
+Other commands:
+
+| Command | What it does |
+| --- | --- |
+| `npm test` | Runs the automatic checks |
+| `npm run lint` | Checks the code style |
+| `npm run build` | Builds the website for the live server |
+
+Supabase setup will be added with the teacher dashboard. 🚧
 
 ## Roadmap
 
 **Stage 0: Plan** ✅
 - Folder structure, language files, sample unit, README
 
-**Stage 1: First website** 🚧
-- Next.js app with Sinhala pages
-- Show teacher-checked units: lesson, videos, questions, past papers, fact cards
+**Stage 1: Student website** ✅
+- Next.js app, Sinhala by default, English too
+- Units: lesson, videos, questions, past papers, fact cards
 - KaTeX formulas and SVG diagrams
-- Fast on cheap phones and slow internet
+- Progress saved on the phone
+- Light pages for cheap phones and slow internet
 
-**Stage 2: More content** 🚧
-- Grade 10 and 11 Maths and Science units in Sinhala
-- Teacher checking process
+**Stage 2: Teacher login and units** 🚧
+- Supabase database and teacher login
+- Write, edit and check units in the teacher dashboard
 
-**Stage 3: Search** 🚧
-- Supabase database and search in Sinhala
+**Stage 3: Question bank and model papers** 🚧
+- Save questions with hints and worked answers
+- Build model papers and print them
 
-**Stage 4: AI tutor** 🚧
-- Answers only from checked content, shows its source, hint first
+**Stage 4: Past paper search** 🚧
+- Search by year, subject, topic and question number
 
-**Stage 5: More languages** 🚧
-- English, then Tamil
+**Stage 5: AI** 🚧
+- AI-drafted answers for teachers, saved as draft
+- AI tutor for students: checked content only, shows its source, hint first
 
-**Later** 🚧
-- More O/L subjects
-- A/L
+**Stage 6: More** 🚧
+- Search for students
+- Tamil
+- More O/L subjects, then A/L
 - Works offline for saved units
 
 ## License

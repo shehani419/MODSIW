@@ -42,8 +42,26 @@ If anything in a checked file changes later, the file goes back to `"draft"`.
 
 ## Model questions
 
-Each question has three parts, in this order:
+Each question starts with `## ` and has three parts, in this order:
 
-1. The question
-2. A hint (helps the student start, without giving the answer)
-3. A worked answer, step by step
+1. The question text
+2. A `### ` heading, then the hint (helps the student start, without giving
+   the answer)
+3. A second `### ` heading, then the worked answer, step by step
+
+The website reads the parts by their order, so the heading words can be in
+any language.
+
+## Fact cards
+
+Each card starts with `## `. The heading is the card title.
+
+## Previewing drafts on your computer
+
+Students never see drafts. To see your draft while writing:
+
+1. Put `SHOW_DRAFTS=true` in `.env.local`.
+2. Run `npm run dev` and open http://localhost:3000.
+
+Drafts show a yellow "draft" warning. This setting does nothing on the live
+website.

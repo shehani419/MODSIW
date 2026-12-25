@@ -1,20 +1,23 @@
 # src/components/
 
-> **Not built yet.**
+Small parts used on many pages.
 
-Small parts used on many pages. Planned parts:
+## Built
 
-- Big, clear buttons with an icon and a label
-- Language switcher (සිංහල / English / தமிழ்)
-- Lesson text with KaTeX formulas
-- YouTube player (uses YouTube's own embedded player, loads only when tapped)
-- Question card with "Show a hint" and "Show the full answer"
-- Fact card with an SVG diagram
-- Past paper link
+- `Icon.tsx`: simple line icons drawn in SVG (no icon library)
+- `LanguageSwitcher.tsx`: links to the same page in each enabled language
+- `YouTubePlayer.tsx`: shows a small picture first; YouTube's own player loads
+  only after a tap
+- `Progress.tsx`: "I finished this unit" button and "continue learning" list.
+  Progress is saved only on the student's phone.
+
+## Not built yet
+
 - Search box
+- Tutor chat
 
-Rules:
+## Rules
 
-- No fixed words inside components. Take words from `locales/`.
-- Large, readable text. Touch targets big enough for a thumb.
+- No fixed words inside components. Take words from `locales/` and pass them in.
+- Large, readable text. Touch targets at least 44px high.
 - No heavy libraries. Every kilobyte counts on slow internet.
