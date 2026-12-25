@@ -33,7 +33,7 @@ The website is in **Sinhala first**, then English, then Tamil.
 | Links to past papers | 🚧 Not built yet |
 | Fact cards with SVG diagrams | 🚧 Not built yet |
 | Search | 🚧 Not built yet |
-| AI tutor that answers only from checked content | 🚧 Not built yet |
+| AI tutor that answers only from the content of that subject | 🚧 Not built yet |
 | Sinhala, English and Tamil | Language files: first draft. Website: 🚧 |
 
 Subjects in the first version: **Maths** and **Science**.
@@ -41,7 +41,7 @@ Other subjects and A/L will come later.
 
 ### How the AI tutor will work 🚧
 
-- It answers **only from teacher-checked content**.
+- It answers **only from the content of that subject**.
 - It **shows its source**: which unit and which part.
 - It gives a **hint first**. The student taps to see the full answer.
 - If it cannot find checked content, it says so. It does not guess.
