@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Our own short summary of the official syllabus, written by the team. Link to the official document. Do not paste the whole document.",
+  "source": {
+    "title": "PLACEHOLDER: 10 ශ්‍රේණිය ගණිතය විෂය නිර්දේශය",
+    "publisher": "National Institute of Education (NIE)",
+    "url": "",
+    "year": null
+  },
+  "topics": [
+    {
+      "id": "g10-maths-sets",
+      "unit": "sets",
+      "title": "කුලක",
+      "competency": "PLACEHOLDER: නිපුණතාව මෙහි ලියන්න",
+      "learningOutcomes": [
+        "PLACEHOLDER: ඉගෙනුම් ඵලය 1",
+        "PLACEHOLDER: ඉගෙනුම් ඵලය 2"
+      ],
+      "periods": null
+    }
+  ]
+}

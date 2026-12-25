@@ -4,8 +4,8 @@ A free learning website for Sri Lankan O/L students.
 
 [සිංහලෙන් කියවන්න (Read in Sinhala)](README.si.md)
 
-> **Project status: early building.** The student pages work, using the
-> sample "Sets" unit. The teacher dashboard, search and AI tutor are
+> **Project status: early building.** The subject dashboard works, using the
+> sample "Sets" unit. The AI paper creator, Ask AI and search are
 > **not built yet**. Parts that are not built yet are marked 🚧.
 
 ## What this project is
@@ -19,61 +19,64 @@ The website is in **Sinhala first**, then English, then Tamil.
 ## Who it is for
 
 - Students in **Grade 10 and Grade 11** preparing for the G.C.E. O/L exam
-- Students using **cheap phones** and **slow internet**
-- Teachers who want to write and check lessons
+- **Teachers** looking for past papers, marking schemes and model papers
+- People using **cheap phones** and **slow internet**, as well as computers
+
+Students and teachers do not contact each other through the site. It is a
+free resource for each of them.
 
 ## Features
 
-The website has two dashboards: one for **students** (no login) and one for
-**teachers** (with login).
+There is **one dashboard for everyone**: students, teachers and parents. No
+login. Nobody uploads or edits content on the site: **our development team
+supplies all the content**.
 
-### Student dashboard
+Pick a subject and grade (for example *Maths · Grade 10*) to open its
+dashboard. It has these tabs:
+
+| Tab | What it holds | Status |
+| --- | --- | --- |
+| **Units** | Lesson, videos, fact cards, model questions (hint first, then the worked answer) | ✅ Built (sample content only) |
+| **Past papers** | Every O/L paper of the subject with its marking scheme, by year. Links only. | ✅ Built (no real links yet) |
+| **Paper creator** | AI creates model papers and questions that follow the grade's syllabus | Page and syllabus view ✅, AI 🚧 |
+| **Ask AI** | AI agent that answers questions about the chosen subject only, following the Sri Lankan syllabus | 🚧 Not built yet |
+| **Search** | Search within the subject | 🚧 Not built yet |
+
+Also:
 
 | Feature | Status |
 | --- | --- |
-| Lessons ordered by level › subject › grade › unit | ✅ Built (sample content only) |
-| Short lessons with formulas (KaTeX) | ✅ Built |
-| YouTube videos, played in YouTube's own player | ✅ Built (loads only after a tap) |
-| Model questions with a hint, then a worked answer | ✅ Built (works without JavaScript) |
-| Links to past papers | ✅ Built |
-| Fact cards with SVG diagrams | ✅ Built |
-| Progress saved on the student's own phone | ✅ Built |
+| Progress saved on the user's own device | ✅ Built |
+| Wider layout on computer screens | ✅ Built |
 | Sinhala and English | ✅ Built. Words are a first draft. |
 | Tamil | Words drafted, turned off until a Tamil speaker checks them |
-| Search | 🚧 Not built yet |
-| AI tutor that answers only from checked content | 🚧 Not built yet |
-
-### Teacher dashboard 🚧
-
-| Feature | Status |
-| --- | --- |
-| Teacher login | 🚧 Not built yet |
-| Write and edit units, and mark them teacher-checked | 🚧 Not built yet |
-| Question bank with hints and worked answers | 🚧 Not built yet |
-| Create model papers from the question bank, and print them | 🚧 Not built yet |
-| Search past papers by year, topic and question number (links only) | 🚧 Not built yet |
-| Get AI-drafted answers for questions, saved as draft until checked | 🚧 Not built yet |
 
 Subjects in the first version: **Maths** and **Science**.
 Other subjects and A/L will come later.
 
-### How the AI tutor will work 🚧
+### How the AI will work 🚧
 
-- It answers **only from teacher-checked content**.
-- It **shows its source**: which unit and which part.
-- It gives a **hint first**. The student taps to see the full answer.
-- If it cannot find checked content, it says so. It does not guess.
+- It covers **only the subject the user has chosen**.
+- It follows **our team's summary of the Sri Lankan syllabus** for that grade
+  (`syllabus.json`), and the grade's paper format (`paper-format.json`).
+- It **shows which syllabus topic** an answer or question comes from.
+- For questions, it gives a **hint first**, then the full answer.
+- Everything it makes is labelled **"Made by AI from the syllabus. Check
+  before use."**, because nobody has checked it.
 - It runs **only on the server**, so the secret key stays safe.
 
 ### Our rules
 
 - Simple words, large text, clear icons.
-- Must work well on cheap phones and slow internet.
+- Must work well on cheap phones and slow internet, and on computers.
 - All button and menu words live in language files, never in the code.
-- Content is either **draft** or **teacher-checked**. Students see only
+- Content our team writes is either **draft** or **teacher-checked**
+  (reviewed by a subject teacher on our team). Users see only
   teacher-checked content.
-- We link to past papers. We do not store copies without written permission.
-- No student accounts in the first version.
+- AI-made content is always labelled as made by AI.
+- We link to past papers and marking schemes. We do not store copies without
+  written permission.
+- No user accounts in the first version.
 - No secret keys in the code.
 
 ## Technology
@@ -84,8 +87,8 @@ Other subjects and A/L will come later.
 - **Noto Sans Sinhala / Tamil**: fonts that show the letters correctly, served
   from our own site ✅
 - **Vitest**: automatic tests ✅
-- **Supabase**: the database, teacher login and search 🚧
-- **Claude API**: AI answers and the AI tutor, called only from the server 🚧
+- **Supabase**: maybe later, for search, if the content grows large 🚧
+- **Claude API**: the paper creator and Ask AI, called only from the server 🚧
 
 ## Folder structure
 
@@ -102,7 +105,7 @@ MODSIW/
 ├── content/               All lessons, separate from the code
 │   └── si/ol/maths/grade-10/01-sets/   The sample unit
 ├── src/
-│   ├── app/               Website pages (student pages built)
+│   ├── app/               Website pages
 │   ├── components/        Reusable parts: icons, video player, progress
 │   ├── tutor/             AI tutor, server only 🚧
 │   ├── lib/               Shared helpers: config, words, content, Markdown
@@ -124,33 +127,38 @@ Each main folder has its own `README.md` that says what it is for.
 - **`locales/`**: every word on a button, menu or message, in each language.
 - **`content/`**: the lessons. Folders go in this order:
   `language / level / subject / grade / unit`.
-- **`src/app/`**: the pages. Student pages are built. Teacher pages 🚧.
+- **`src/app/`**: the pages: home, subject dashboard tabs and units.
 - **`src/components/`**: parts used on many pages, like the video player
   and the progress button.
 - **`src/tutor/`**: the AI tutor. Runs on the server only. 🚧
 - **`src/lib/`**: helpers for reading config, words and content, and for
   turning lessons into web pages.
-- **`supabase/`**: database tables, teacher login and search. 🚧
+- **`supabase/`**: kept for later, if search needs a database. 🚧
 - **`tests/`**: checks that keep the site correct.
 - **`docs/`**: guides, including how to write content and the past papers
   rule.
 
-### What is inside a unit
+### What is inside a grade and a unit
 
 ```
-content/si/ol/maths/grade-10/01-sets/
-├── meta.json          Title, order, keywords and status
-├── lesson.md          The short lesson
-├── videos.json        YouTube video IDs
-├── questions.md       Model questions, each with a hint and a worked answer
-├── past-papers.json   Links to past papers
-├── fact-cards.md      Short fact cards
-└── diagrams/
-    └── venn-diagram.svg
+content/si/ol/maths/
+├── past-papers.json         All O/L past papers and marking schemes (links)
+└── grade-10/
+    ├── syllabus.json        Our summary of the official syllabus (for the AI)
+    ├── paper-format.json    What a model paper looks like (for the AI)
+    └── 01-sets/             One unit
+        ├── meta.json        Title, order, keywords and status
+        ├── lesson.md        The short lesson
+        ├── videos.json      YouTube video IDs
+        ├── questions.md     Model questions, each with a hint and a worked answer
+        ├── past-papers.json Past paper questions on this unit (links)
+        ├── fact-cards.md    Short fact cards
+        └── diagrams/
+            └── venn-diagram.svg
 ```
 
-All files in the sample unit are placeholders marked `"draft"`. Students
-cannot see them yet. See "Run the website" below to preview them.
+All these sample files are placeholders marked `"draft"`. Users cannot see
+them yet. See "Run the website" below to preview them.
 
 ## How to add a new unit
 
@@ -166,8 +174,6 @@ cannot see them yet. See "Run the website" below to preview them.
    `"teacher-checked"` and adds their name and the date.
 
 Full guide: [docs/content-guide.md](docs/content-guide.md)
-
-Later, teachers will do this in the teacher dashboard instead. 🚧
 
 ## How to add a language
 
@@ -213,37 +219,34 @@ Other commands:
 | `npm run lint` | Checks the code style |
 | `npm run build` | Builds the website for the live server |
 
-Supabase setup will be added with the teacher dashboard. 🚧
+The AI parts will need a Claude API key in `.env.local`. 🚧
 
 ## Roadmap
 
 **Stage 0: Plan** ✅
 - Folder structure, language files, sample unit, README
 
-**Stage 1: Student website** ✅
+**Stage 1: Website and units** ✅
 - Next.js app, Sinhala by default, English too
 - Units: lesson, videos, questions, past papers, fact cards
-- KaTeX formulas and SVG diagrams
-- Progress saved on the phone
-- Light pages for cheap phones and slow internet
+- KaTeX formulas and SVG diagrams, progress saved on the device
 
-**Stage 2: Teacher login and units** 🚧
-- Supabase database and teacher login
-- Write, edit and check units in the teacher dashboard
+**Stage 2: Subject dashboard** ✅
+- One dashboard per subject and grade, with tabs
+- Past papers and marking schemes tab (links)
+- Syllabus and paper format files, shown on the paper creator page
+- Wider layout on computer screens
 
-**Stage 3: Question bank and model papers** 🚧
-- Save questions with hints and worked answers
-- Build model papers and print them
+**Stage 3: AI** 🚧 (needs a Claude API key)
+- Paper creator: model papers and questions that follow the syllabus
+- Ask AI: answers about the chosen subject only, following the syllabus
 
-**Stage 4: Past paper search** 🚧
-- Search by year, subject, topic and question number
+**Stage 4: Content** 🚧
+- Real Grade 10 and 11 Maths and Science units, syllabus summaries, paper
+  formats and past paper links, written and checked by our team
 
-**Stage 5: AI** 🚧
-- AI-drafted answers for teachers, saved as draft
-- AI tutor for students: checked content only, shows its source, hint first
-
-**Stage 6: More** 🚧
-- Search for students
+**Stage 5: More** 🚧
+- Search
 - Tamil
 - More O/L subjects, then A/L
 - Works offline for saved units

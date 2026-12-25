@@ -52,7 +52,11 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
   const dict = await getDictionary();
 
   return (
-    <html lang={code} className={`${sinhala.variable} ${tamil.variable} ${latin.variable}`}>
+    <html
+      lang={code}
+      className={`${sinhala.variable} ${tamil.variable} ${latin.variable}`}
+      data-scroll-behavior="smooth"
+    >
       <body>
         <header className="site-header">
           <Link href={`/${code}`} className="site-name">

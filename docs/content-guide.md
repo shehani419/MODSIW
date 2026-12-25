@@ -1,6 +1,6 @@
 # Content guide
 
-For teachers and writers who add lessons.
+For our development team, who write all the content on the site.
 
 ## Writing style
 
@@ -65,3 +65,33 @@ Students never see drafts. To see your draft while writing:
 
 Drafts show a yellow "draft" warning. This setting does nothing on the live
 website.
+
+## Grade and subject files
+
+Besides units, each grade and subject has files the dashboard and the AI use.
+
+### `grade-<n>/syllabus.json`
+
+Our own short summary of the official NIE syllabus for this grade. The AI
+paper creator and Ask AI follow it.
+
+- Write the summary in our own words. Do not paste the whole official
+  document. Put its link in `source.url`.
+- One entry in `topics` for each syllabus topic. Use `unit` to link a topic
+  to our unit (for example `"sets"`), or `null` if we have no unit yet.
+- Before it is marked `teacher-checked`, `source.url` must be the official link.
+
+### `grade-<n>/paper-format.json`
+
+What a model paper for this grade looks like: its parts, the number of
+questions and the marks. Fill it in from the official exam or term test
+format. Before it is marked `teacher-checked`, every part needs `questions`
+and `marksEach`.
+
+### `<subject>/past-papers.json`
+
+Every O/L past paper of the subject, with `paperUrl` and `markingSchemeUrl`.
+Both must be official `https://` links. Use `units` to list which of our
+units the paper covers. Follow [past-papers-policy.md](past-papers-policy.md).
+
+`npm test` checks all these rules.

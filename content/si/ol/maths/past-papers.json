@@ -1,0 +1,19 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "All O/L past papers for this subject, with marking schemes. Links only. Store a copy only with written permission, and record it in permissionRef. See docs/past-papers-policy.md.",
+  "papers": [
+    {
+      "year": null,
+      "paper": "PLACEHOLDER: Paper I",
+      "language": "si",
+      "paperUrl": "",
+      "markingSchemeUrl": "",
+      "publisher": "PLACEHOLDER: who published the paper",
+      "units": ["sets"],
+      "storedCopy": false,
+      "permissionRef": null
+    }
+  ]
+}

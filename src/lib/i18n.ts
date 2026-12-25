@@ -15,11 +15,14 @@ const cache = new Map<string, Dictionary>();
 
 export function loadDictionary(code: string): Dictionary {
   if (!isEnabledLanguage(code)) throw new Error(`Language not enabled: ${code}`);
-  let dict = cache.get(code);
+  // Keep words in memory on the live site. In development, read the file
+  // each time, so edits show without restarting the server.
+  const useCache = process.env.NODE_ENV === "production";
+  let dict = useCache ? cache.get(code) : undefined;
   if (!dict) {
     const file = path.join(process.cwd(), "locales", `${code}.json`);
     dict = JSON.parse(fs.readFileSync(file, "utf8")) as Dictionary;
-    cache.set(code, dict);
+    if (useCache) cache.set(code, dict);
   }
   return dict;
 }

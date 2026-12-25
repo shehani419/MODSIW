@@ -435,3 +435,131 @@ h4 {
   color: var(--muted);
   padding: 2rem 0;
 }
+
+/* Subject dashboard */
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--line);
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 48px;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tab.active {
+  color: var(--brand);
+  border-bottom: 4px solid var(--brand);
+}
+
+.button-secondary {
+  background: var(--card);
+  color: var(--brand);
+}
+
+.button-secondary:hover {
+  background: #eef3fa;
+}
+
+.paper-year h3 {
+  margin-top: 1.5rem;
+}
+
+.paper-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.paper-name {
+  font-weight: 600;
+}
+
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ai-notice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: #eef3fa;
+  color: var(--brand-dark);
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+
+.syllabus-list,
+.format-list {
+  padding-left: 1.25rem;
+}
+
+.syllabus-list > li {
+  margin-bottom: 1rem;
+}
+
+.syllabus-list p {
+  margin: 0.25rem 0;
+}
+
+/* Wider screens: computers and tablets */
+
+@media (min-width: 60em) {
+  .page {
+    max-width: 72rem;
+    padding: 1.5rem 2rem 4rem;
+  }
+
+  .site-header {
+    padding: 0.75rem 2rem;
+  }
+
+  .subject-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tile-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .video-list,
+  .fact-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Keep the reading width comfortable for lessons. */
+  .unit .prose,
+  .question-list {
+    max-width: 48rem;
+  }
+
+  .section-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 0.5rem 0;
+    background: var(--bg);
+  }
+}

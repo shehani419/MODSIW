@@ -20,6 +20,32 @@
   "unitList": {
     "empty": "No lessons yet. Please check again later."
   },
+  "dashboard": {
+    "units": "Units",
+    "pastPapers": "Past papers",
+    "paperCreator": "Paper creator"
+  },
+  "pastPapers": {
+    "title": "Past papers and marking schemes",
+    "paper": "Paper",
+    "markingScheme": "Marking scheme",
+    "linkNote": "These links open the official websites.",
+    "empty": "No papers yet. Please check again later.",
+    "unknownYear": "Year not known"
+  },
+  "paperCreator": {
+    "title": "Create a model paper",
+    "intro": "The AI creates model papers and questions that follow this grade's syllabus.",
+    "notReady": "This part is not ready yet.",
+    "aiNotice": "Made by AI from the syllabus. Check before use.",
+    "syllabusHeading": "Syllabus it follows",
+    "officialSyllabus": "Official syllabus",
+    "formatHeading": "Paper format",
+    "questions": "questions",
+    "marks": "marks",
+    "minutes": "minutes",
+    "noSyllabus": "The syllabus for this grade has not been added yet."
+  },
   "unit": {
     "lesson": "Lesson",
     "videos": "Videos",

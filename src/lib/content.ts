@@ -1,7 +1,7 @@
-// Loads units from the content/ folder.
-// Later the teacher dashboard will save units in Supabase, and this file will
-// read from there instead. Pages only use the functions below, so they will
-// not need to change.
+// Loads units, syllabus summaries, paper formats and past paper lists from
+// the content/ folder. Our development team writes all of it.
+// Pages only use the functions below, so if content later moves to a
+// database, only this file needs to change.
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
@@ -180,4 +180,78 @@ export function getUnit(address: UnitAddress, unit: string): Unit | undefined {
   }
 
   return result;
+}
+
+// ---- Grade and subject files: syllabus, paper format, past papers ----
+
+export type SyllabusTopic = {
+  id: string;
+  unit: string | null;
+  title: string;
+  competency: string;
+  learningOutcomes: string[];
+  periods: number | null;
+};
+
+export type Syllabus = {
+  status: Status;
+  source: { title: string; publisher: string; url: string; year: number | null };
+  topics: SyllabusTopic[];
+};
+
+export type PaperPart = {
+  id: string;
+  title: string;
+  questionType: string;
+  questions: number | null;
+  marksEach: number | null;
+};
+
+export type PaperFormat = { status: Status; durationMinutes: number | null; parts: PaperPart[] };
+
+export type SubjectPastPaper = {
+  year: number | null;
+  paper: string;
+  language: string;
+  paperUrl: string;
+  markingSchemeUrl: string;
+  publisher: string;
+  units: string[];
+};
+
+export type SubjectAddress = { lang: string; level: string; subject: string };
+
+function visibleFile<T extends { status: string }>(parts: string[], name: string): T | undefined {
+  const json = readJson<T>(parts, name);
+  if (!json || !isStatus(json.status) || !isVisible(json.status)) return undefined;
+  return json;
+}
+
+/** The team's summary of the official syllabus for one grade. */
+export function getSyllabus(address: UnitAddress): Syllabus | undefined {
+  const grade = gradeParts(address);
+  return grade ? visibleFile<Syllabus>(grade, "syllabus.json") : undefined;
+}
+
+/** What a model paper for one grade looks like. */
+export function getPaperFormat(address: UnitAddress): PaperFormat | undefined {
+  const grade = gradeParts(address);
+  return grade ? visibleFile<PaperFormat>(grade, "paper-format.json") : undefined;
+}
+
+/** All past papers of a subject, newest first. Only entries with real links. */
+export function listPastPapers({ lang, level, subject }: SubjectAddress): {
+  status: Status;
+  papers: SubjectPastPaper[];
+} | undefined {
+  if (![lang, level, subject].every((s) => SAFE_SEGMENT.test(s))) return undefined;
+  const json = visibleFile<{ status: Status; papers: SubjectPastPaper[] }>(
+    [lang, level, subject],
+    "past-papers.json",
+  );
+  if (!json) return undefined;
+  const papers = json.papers
+    .filter((p) => /^https:\/\//.test(p.paperUrl) || /^https:\/\//.test(p.markingSchemeUrl))
+    .sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
+  return { status: json.status, papers };
 }
