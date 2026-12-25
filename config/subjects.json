@@ -1,0 +1,18 @@
+{
+  "subjects": [
+    {
+      "code": "maths",
+      "nameKey": "subject.maths",
+      "icon": "calculator",
+      "levels": ["ol"],
+      "enabled": true
+    },
+    {
+      "code": "science",
+      "nameKey": "subject.science",
+      "icon": "flask",
+      "levels": ["ol"],
+      "enabled": true
+    }
+  ]
+}

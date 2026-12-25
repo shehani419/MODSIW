@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Real environment files hold secret keys. Never commit them.
+.env
+.env.*
+!.env.example
+
+# Supabase local files
+supabase/.branches/
+supabase/.temp/
+
+# Logs and test output
+*.log
+coverage/
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

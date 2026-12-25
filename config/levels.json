@@ -1,0 +1,16 @@
+{
+  "levels": [
+    {
+      "code": "ol",
+      "nameKey": "level.ol",
+      "grades": [10, 11],
+      "enabled": true
+    },
+    {
+      "code": "al",
+      "nameKey": "level.al",
+      "grades": [12, 13],
+      "enabled": false
+    }
+  ]
+}

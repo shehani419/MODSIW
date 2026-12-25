@@ -1,0 +1,15 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Store only the YouTube video ID. Videos play in YouTube's own player. Do not download or copy videos.",
+  "videos": [
+    {
+      "youtubeId": "",
+      "title": "PLACEHOLDER: වීඩියෝවේ මාතෘකාව",
+      "channel": "PLACEHOLDER: channel name",
+      "language": "si",
+      "durationMinutes": null
+    }
+  ]
+}

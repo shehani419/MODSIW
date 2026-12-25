@@ -1,0 +1,58 @@
+{
+  "site": {
+    "name": "MODSIW",
+    "tagline": "Free learning for O/L students"
+  },
+  "nav": {
+    "home": "Home",
+    "search": "Search",
+    "askTutor": "Ask the tutor",
+    "back": "Back"
+  },
+  "search": {
+    "placeholder": "Search for a lesson or a word",
+    "noResults": "Nothing found"
+  },
+  "unit": {
+    "lesson": "Lesson",
+    "videos": "Videos",
+    "modelQuestions": "Model questions",
+    "workedAnswer": "Worked answer",
+    "pastPapers": "Past papers",
+    "factCards": "Fact cards"
+  },
+  "tutor": {
+    "title": "Tutor",
+    "inputPlaceholder": "Type your question here",
+    "send": "Send",
+    "showHint": "Show a hint",
+    "showFullAnswer": "Show the full answer",
+    "source": "Source",
+    "noAnswer": "I do not have an answer for this. Please ask your teacher."
+  },
+  "language": {
+    "label": "Language",
+    "si": "සිංහල",
+    "en": "English",
+    "ta": "தமிழ்"
+  },
+  "level": {
+    "ol": "G.C.E. Ordinary Level",
+    "al": "G.C.E. Advanced Level"
+  },
+  "subject": {
+    "label": "Subject",
+    "maths": "Mathematics",
+    "science": "Science"
+  },
+  "grade": {
+    "label": "Grade",
+    "10": "Grade 10",
+    "11": "Grade 11"
+  },
+  "status": {
+    "loading": "Loading...",
+    "offline": "No internet connection",
+    "notFound": "This page was not found"
+  }
+}

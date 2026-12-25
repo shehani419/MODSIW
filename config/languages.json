@@ -1,0 +1,25 @@
+{
+  "languages": [
+    {
+      "code": "si",
+      "nameKey": "language.si",
+      "font": "Noto Sans Sinhala",
+      "default": true,
+      "enabled": true
+    },
+    {
+      "code": "en",
+      "nameKey": "language.en",
+      "font": "Noto Sans",
+      "default": false,
+      "enabled": true
+    },
+    {
+      "code": "ta",
+      "nameKey": "language.ta",
+      "font": "Noto Sans Tamil",
+      "default": false,
+      "enabled": false
+    }
+  ]
+}

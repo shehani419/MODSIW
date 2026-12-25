@@ -1,0 +1,17 @@
+{
+  "status": "draft",
+  "checkedBy": null,
+  "checkedOn": null,
+  "note": "Links only. Do not store copies of past papers unless we have written permission. See docs/past-papers-policy.md.",
+  "papers": [
+    {
+      "year": null,
+      "paper": "PLACEHOLDER: e.g. Paper I",
+      "questionNumbers": [],
+      "url": "",
+      "publisher": "PLACEHOLDER: who published the paper",
+      "storedCopy": false,
+      "permissionRef": null
+    }
+  ]
+}
